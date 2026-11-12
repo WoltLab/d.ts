@@ -6,8 +6,10 @@
  * @license GNU Lesser General Public License <http://opensource.org/licenses/lgpl-license.php>
  * @since 5.2
  */
-import Value from "../Value";
-declare class Attachment extends Value {
-    constructor(fieldId: string);
+import Field from "../Field";
+import { FormBuilderData } from "../../Data";
+declare class Attachment extends Field {
+    protected _getData(): FormBuilderData;
+    protected _readField(): void;
 }
 export = Attachment;
