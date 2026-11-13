@@ -8,6 +8,7 @@
 type CallbackSelect = (listItem: HTMLElement) => void;
 type SelectFieldOrHiddenInput = HTMLInputElement | HTMLSelectElement;
 interface LanguageData {
+    bcp47?: string;
     iconPath: string;
     languageCode?: string;
     languageName: string;

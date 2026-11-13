@@ -63,7 +63,7 @@ export declare function Home(event: KeyboardEvent): boolean;
 /**
  * Returns true if the pressed key equals 'Space'.
  *
- * @deprecated 5.4 Use `event.key === "Space"` instead.
+ * @deprecated 5.4 Use `event.key === " "` instead.
  */
 export declare function Space(event: KeyboardEvent): boolean;
 /**
