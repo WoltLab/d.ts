@@ -7,6 +7,9 @@ import "WoltLabSuite/Core/Component/File/woltlab-core-file";
 export declare function getUploaderToken(element: HTMLElement): string | undefined;
 export declare function trackUploadProgress(element: HTMLElement, file: WoltlabCoreFileElement): void;
 export declare function removeUploadProgress(element: HTMLElement): void;
+/**
+ * Returns the reason for a failed upload as plain text.
+ */
 export declare function getErrorMessageFromFile(file: WoltlabCoreFileElement): string;
 export declare function fileInitializationFailed(element: HTMLElement, file: WoltlabCoreFileElement, reason: unknown): void;
 export declare function insertFileInformation(container: HTMLElement, file: WoltlabCoreFileElement): void;

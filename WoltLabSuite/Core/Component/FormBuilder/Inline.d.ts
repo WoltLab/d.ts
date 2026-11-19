@@ -4,7 +4,13 @@
  *
  * The form is expected to be the only content of the container element. The
  * controller responds with `{ form }` if the validation failed and with
- * `{ form, result }` on success, the form is re-rendered in both cases.
+ * `{ form, result }` on success, the form is re-rendered in both cases. A
+ * successful response without a form (`{ result }`) destroys the form after
+ * the callback has settled, which is used by forms that are only shown
+ * temporarily, e.g. to edit a message. This allows the form to remain visible
+ * until the caller has replaced it. The callback must replace or remove the
+ * container itself and must not render into it, because the container is
+ * emptied afterwards.
  *
  * @author Marcel Werk
  * @copyright 2001-2026 WoltLab GmbH
@@ -12,10 +18,18 @@
  * @since 6.3
  */
 type SuccessCallback<T> = (result: T) => void | Promise<void>;
+export type InlineFormHandle = {
+    /**
+     * Destroys the editors, discards their drafts and removes the form from
+     * the container.
+     */
+    destroy(): Promise<void>;
+};
 /**
  * Sets up the form with the given id that has been rendered into the given
  * container. The callback is invoked with the result of a successful
- * submission after the form has been reset.
+ * submission after the form has been reset or before it is destroyed. In the
+ * latter case the callback must not render into the container.
  */
-export declare function setupInlineForm<T = unknown>(container: HTMLElement, formId: string, endpoint: string, onSuccess: SuccessCallback<T>): void;
+export declare function setupInlineForm<T = unknown>(container: HTMLElement, formId: string, endpoint: string, onSuccess: SuccessCallback<T>): InlineFormHandle;
 export {};
