@@ -16,7 +16,7 @@ interface ThreadOptions {
     };
     postInlineEditor: {
         canEditLine: boolean;
-        quoteManager: typeof window.WCF.Message.Quote.Manager;
+        quoteManager: undefined;
     };
 }
 /**
