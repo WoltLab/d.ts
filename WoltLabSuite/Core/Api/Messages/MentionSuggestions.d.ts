@@ -18,5 +18,9 @@ type Item = {
     type: "group";
 };
 type Response = Item[];
-export declare function mentionSuggestions(query: string): Promise<Response>;
+export type MentionContext = {
+    objectType: string;
+    objectID: number;
+};
+export declare function mentionSuggestions(query: string, context?: MentionContext): Promise<Response>;
 export {};

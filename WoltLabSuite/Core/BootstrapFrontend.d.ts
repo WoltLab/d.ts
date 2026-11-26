@@ -6,6 +6,7 @@
  * @license  GNU Lesser General Public License <http://opensource.org/licenses/lgpl-license.php>
  */
 import { ShareProvider } from "./Ui/Message/Share/Providers";
+import type { StyleChangerStyle } from "./Controller/Style/Changer";
 interface BootstrapOptions {
     backgroundQueue: {
         url: string;
@@ -20,7 +21,7 @@ interface BootstrapOptions {
     dynamicColorScheme: boolean;
     executeCronjobs: string | undefined;
     shareButtonProviders?: ShareProvider[];
-    styleChanger: boolean;
+    styleChanger?: StyleChangerStyle[];
     removeQuotes?: string[];
     usedQuotes?: Map<string, string[]>;
     reportEndpoint: string;

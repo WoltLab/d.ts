@@ -62,7 +62,7 @@ declare class UiMessageManager implements AjaxCallbackObject {
     /**
      * Toggles the message status bade for provided element.
      */
-    protected _toggleMessageStatus(element: HTMLElement, className: string, phrase: string, badgeColor: string, addBadge: boolean): void;
+    protected _toggleMessageStatus(element: HTMLElement, className: string, phrase: string, badgeClassName: string, addBadge: boolean, iconName?: string): void;
     /**
      * Transforms camel-cased property names into their attribute equivalent.
      *

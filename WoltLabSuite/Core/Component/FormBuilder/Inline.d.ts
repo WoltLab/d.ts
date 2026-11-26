@@ -24,6 +24,14 @@ export type InlineFormHandle = {
      * the container.
      */
     destroy(): Promise<void>;
+    /**
+     * Discards the input of the editors by deleting the uploaded attachments
+     * and resetting the editors, which also removes their drafts. The form
+     * remains usable afterwards.
+     *
+     * Attachments that already belong to an existing message are preserved.
+     */
+    discard(): Promise<void>;
 };
 /**
  * Sets up the form with the given id that has been rendered into the given
