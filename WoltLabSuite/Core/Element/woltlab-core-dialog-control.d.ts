@@ -23,6 +23,8 @@ export declare class WoltlabCoreDialogControlElement extends HTMLElement {
     get cancel(): string | undefined;
     set extra(extra: string | undefined);
     get extra(): string | undefined;
+    set danger(danger: boolean);
+    get danger(): boolean;
     connectedCallback(): void;
 }
 export interface WoltlabCoreDialogControlElement extends HTMLElement {

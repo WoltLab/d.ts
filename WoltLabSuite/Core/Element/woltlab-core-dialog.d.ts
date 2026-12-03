@@ -23,6 +23,7 @@ export type WoltlabCoreDialogControlOptions = {
     cancel: string | undefined;
     extra: string | undefined;
     isAlert: boolean;
+    isDanger: boolean;
     primary: string;
 };
 export declare class WoltlabCoreDialogElement extends HTMLElement {

@@ -15,8 +15,14 @@ type Response = {
     progress?: number;
     queueID?: number | null;
     redirectLocation?: string;
-    step: "install" | "rollback" | "success" | "uninstall";
+    step: "install" | "rollback" | "success" | "suggestedPackages" | "uninstall";
+    success?: Response;
+    suggestedPackages?: SuggestedPackages;
     template?: string;
+};
+type SuggestedPackages = {
+    packageIDs: number[];
+    suggestions: string[];
 };
 type InstallationOptions = {
     allowRollback: boolean;

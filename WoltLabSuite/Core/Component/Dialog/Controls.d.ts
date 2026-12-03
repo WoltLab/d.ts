@@ -12,6 +12,7 @@ type AlertOptions = {
     primary: string;
 };
 type ConfirmationOptions = {
+    isDanger: boolean;
     primary: string;
 };
 export type PromptOptions = {
