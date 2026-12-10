@@ -1,8 +1,8 @@
 /**
- * Enables the editing of the board icons.
+ * Enables the editing of a board icon.
  *
- * @author Alexander Ebert
- * @copyright 2001-2022 WoltLab GmbH
+ * @author Alexander Ebert, Marcel Werk
+ * @copyright 2001-2026 WoltLab GmbH
  * @license WoltLab License <http://www.woltlab.com/license-agreement.html>
  */
-export declare function setup(): void;
+export declare function setup(container: HTMLElement): void;

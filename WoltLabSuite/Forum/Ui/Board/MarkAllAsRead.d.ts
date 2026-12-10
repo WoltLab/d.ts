@@ -4,6 +4,7 @@
  * @author  Matthias Schmidt
  * @copyright  2001-2021 WoltLab GmbH
  * @license  WoltLab License <http://www.woltlab.com/license-agreement.html>
+ * @deprecated 6.3 Use `WoltLabSuite/Forum/Component/Board/MarkAllBoardsAsRead` instead.
  */
 import { AjaxCallbackObject, RequestOptions } from "WoltLabSuite/Core/Ajax/Data";
 export type BoardMarkAllAsReadCallback = () => void;

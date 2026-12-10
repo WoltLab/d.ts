@@ -11,15 +11,11 @@ type LabelGroupMapping = Record<BoardId, LabelGroupId[]>;
 declare class ControllerThreadLabelCondition {
     private readonly _boardSelector;
     private readonly _labelGroupMapping;
-    private readonly _labelLists;
+    private readonly _labelGroups;
     constructor(boardSelectorId: string, labelGroupMapping: LabelGroupMapping);
     /**
      * Toggles the visible label groups based on the selected board.
      */
     private change;
-    /**
-     * Unsets selected labels for invisible label choosers.
-     */
-    private submit;
 }
 export = ControllerThreadLabelCondition;
