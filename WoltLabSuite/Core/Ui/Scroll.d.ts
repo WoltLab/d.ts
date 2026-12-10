@@ -1,5 +1,10 @@
 type Callback = () => void;
 /**
+ * Returns the scroll behavior for programmatic scrolling, scrolling instantly
+ * if the user has requested to minimize non-essential motion.
+ */
+export declare function getScrollBehavior(): ScrollBehavior;
+/**
  * Scrolls to target element, optionally invoking the provided callback once scrolling has ended.
  *
  * @param       {Element}       element         target element

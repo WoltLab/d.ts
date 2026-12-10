@@ -26,6 +26,10 @@ export declare function remove(query: string, uuid: string): void;
  */
 export declare function is(query: string): boolean;
 /**
+ * Returns true if the user has requested to minimize non-essential motion.
+ */
+export declare function prefersReducedMotion(): boolean;
+/**
  * Disables scrolling of body element.
  */
 export declare function scrollDisable(): void;
