@@ -10,6 +10,7 @@
 export type Response = {
     nextPageNotice: string;
     pageNo: number;
+    pages: number;
     template: string;
 };
 export declare function getNewPosts(threadId: number, pageNo: number): Promise<Response>;
